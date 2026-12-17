@@ -6,6 +6,25 @@ Recipe concept: a precisely weighed iced matcha latte built on a
 with 10g honey while warm, then layered over 180g cold milk and
 120g ice. The entry text below is the full recipe in one paragraph,
 kept under the 500-character limit with exact gram measurements.
+
+Why these ratios work: 4g matcha to 60g water is a concentrated
+1:15 whisking ratio — enough liquid to sift, froth, and fully
+suspend the powder without clumps, yet concentrated enough that
+the matcha still tastes vivid after dilution. That concentrate
+against 180g cold milk gives a 1:45 matcha-to-milk balance, so
+the milk softens the grassy edge without washing the drink pale
+or milky; the 120g ice then chills and gently dilutes it toward
+the final sipping strength instead of thinning it all at once.
+
+Technique notes behind the wording: the 10g honey is whisked in
+while the matcha concentrate is still warm because honey dissolves
+cleanly in warm liquid and would otherwise sink and streak in cold
+milk. Pouring the concentrate slowly over the back of a spoon
+breaks its fall and spreads it across the surface, so it floats
+as a distinct green layer over the white milk rather than plunging
+straight through. The 75°C tip is the bitterness guardrail: water
+that hot extracts the sweet, umami notes, while boiling water
+scalds the powder and turns the whole glass harsh and bitter.
 """
 
 import os
